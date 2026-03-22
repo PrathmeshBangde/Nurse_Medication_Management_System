@@ -10,6 +10,7 @@ const app = express();
 
 // Use CORS middleware
 app.use(cors());
+console.log("prathmesh bangde");
 
 // Use body-parser middleware
 app.use(bodyParser.json());
